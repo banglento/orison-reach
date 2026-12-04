@@ -1,5 +1,9 @@
 # Orison Reach
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/banglento/orison-reach/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/banglento/orison-reach/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 A space exploration game about doing a job properly. Nine worlds hang in the Orison sector and nobody has ever landed on any of them. You fly the survey ship. Scan a world, read what the scan says, set down at the marked site, and write down what you find. Get to **150 data** and the sector is charted. Run the tanks dry first and the ship just drifts — log unfinished, mission over.
 
 Fuel is the whole argument of the game. Every burn costs some. Ice and volcanic worlds let you siphon a little back, and Kestrel Depot, the station near the middle of the sector, will top you up for free if you can reach it. So the route matters: sweep the near worlds first, or gamble on a long leg to a rich one?
